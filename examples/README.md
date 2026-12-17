@@ -9,5 +9,6 @@ They are reference code; adjust pins, backlight, touch and other settings to you
 | 例程 / Project | 平台 / Platform | 驱动 IC / Driver IC | 接口 / Interface | 说明 / Description |
 |---|---|---|---|---|
 | [`esp32p4-st7703-mipi-display-test`](./esp32p4-st7703-mipi-display-test/) | ESP32-P4 · ESP-IDF | ST7703 | MIPI | 显示测试、LVGL 彩条/灰阶/刷新动画、TE 防撕裂 / display test, LVGL color bars/gray scale/refresh animation, TE tear-free |
+| [`esp32p4-idf5_st7703-mipi_esp-lvgl-port_lvgl8`](./esp32p4-idf5_st7703-mipi_esp-lvgl-port_lvgl8/) | ESP32-P4 · ESP-IDF | ST7703 | MIPI | 显示测试 / display test|
 
 如有问题请联系技术支持。 / Contact technical support if you have questions.
